@@ -16,4 +16,7 @@ mitmPort: 9090
 
 * Pass env variables cmds
 * Wait for container e.g. using `HEALTHCHECKS`
-* Only start single SUT container for replay modus
+* Only start single SUT container for replay
+* How to handle stateful request?
+  * Add unique url param? `/my-url?replayId=123`
+    * How to guarantee consistent ordering? Replay id has to deterministic?
