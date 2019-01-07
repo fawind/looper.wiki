@@ -11,3 +11,9 @@ overrides:
 
 mitmPort: 9090
 ```
+
+## Open Tasks
+
+* Pass env variables cmds
+* Wait for container e.g. using `HEALTHCHECKS`
+* Only start single SUT container for replay modus
